@@ -1,0 +1,1 @@
+command to generate fresh module : npx nest generate resource product
