@@ -1,0 +1,287 @@
+{
+	"info": {
+		"_postman_id": "c8271a99-d218-4ba5-9432-e7e141963f1e",
+		"name": "new Jayeek",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40450904"
+	},
+	"item": [
+		{
+			"name": "Select Role",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGM0ZmIwNGU1YTUzNmU0NmJjMzllNmQiLCJwaG9uZU51bWJlciI6Iis5NjY1MDEyMzQ1NjgiLCJzdGF0dXMiOiJQRU5ESU5HX1JPTEVfU0VMRUNUSU9OIiwiaWF0IjoxNzU3NzYxNjAxLCJleHAiOjE3NTc3NjI1MDF9.DIipJS0gzVL-SsG26h-nzorne40J4q13kKrJUbKtu5Q",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"role\": \"DRIVER\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/auth/select-role",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"auth",
+						"select-role"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "VerifyOtp",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"phoneNumber\": \"+966501234568\",\r\n  \"countryCode\": \"+966\",\r\n  \"code\": \"185730\" \r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/auth/verify-otp",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"auth",
+						"verify-otp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"phoneNumber\": \"+966501234568\",\r\n  \"countryCode\": \"+966\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/auth/resend-otp",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"phoneNumber\": \"+966501234568\",\r\n  \"countryCode\": \"+966\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/auth/resend-otp",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"auth",
+						"resend-otp"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5000/drivers/profile/personal-info",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGM0ZmQxZWU1YTUzNmU0NmJjMzllNzEiLCJwaG9uZU51bWJlciI6Iis5NjY1MDEyMzQ1NjgiLCJzdGF0dXMiOiJBQ1RJVkUiLCJ1c2VyVHlwZSI6IkRSSVZFUiIsImlhdCI6MTc1Nzc2MTYxNCwiZXhwIjoxNzYwMzUzNjE0fQ.Ko2ktZiETS7mVIzSSqQ71htWkZtOTJ_skBb1uen6sHo",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "firstName",
+							"value": "Ahmed",
+							"type": "text"
+						},
+						{
+							"key": "lastName",
+							"value": "Khan",
+							"type": "text"
+						},
+						{
+							"key": "dob",
+							"value": "1992-05-20",
+							"type": "text"
+						},
+						{
+							"key": "gender",
+							"value": "MALE",
+							"type": "text"
+						},
+						{
+							"key": "emergencyNumber",
+							"value": "+966501234567",
+							"type": "text"
+						},
+						{
+							"key": "personalPhoto",
+							"type": "file",
+							"src": "/C:/Users/dev7i/Downloads/Multi-Day Pass (3).pdf"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:5000/drivers/profile/personal-info",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"drivers",
+						"profile",
+						"personal-info"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3000/drivers/profile/documents",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGM0ZmQxZWU1YTUzNmU0NmJjMzllNzEiLCJwaG9uZU51bWJlciI6Iis5NjY1MDEyMzQ1NjgiLCJzdGF0dXMiOiJBQ1RJVkUiLCJ1c2VyVHlwZSI6IkRSSVZFUiIsImlhdCI6MTc1Nzc2MTYxNCwiZXhwIjoxNzYwMzUzNjE0fQ.Ko2ktZiETS7mVIzSSqQ71htWkZtOTJ_skBb1uen6sHo",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "licenseNumber",
+							"value": "A12345678",
+							"type": "text"
+						},
+						{
+							"key": "licenseValidity",
+							"value": "2028-10-15\t",
+							"type": "text"
+						},
+						{
+							"key": "vehicleRegistrationNumber",
+							"value": "B987654",
+							"type": "text"
+						},
+						{
+							"key": "licenseDoc",
+							"type": "file",
+							"src": "/C:/Users/dev7i/Downloads/download.jpg",
+							"disabled": true
+						},
+						{
+							"key": "vehicleRegDoc",
+							"type": "file",
+							"src": "/C:/Users/dev7i/Downloads/download (2).png"
+						},
+						{
+							"key": "selfieDoc",
+							"type": "file",
+							"src": "/C:/Users/dev7i/Downloads/download (2).png"
+						},
+						{
+							"key": "drivingLicenseDoc",
+							"type": "file",
+							"src": "/C:/Users/dev7i/Downloads/download (2).png"
+						},
+						{
+							"key": "IdCardDoc",
+							"type": "file",
+							"src": "/C:/Users/dev7i/Downloads/download (2).png"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://localhost:5000/drivers/profile/driving-license",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"drivers",
+						"profile",
+						"driving-license"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
